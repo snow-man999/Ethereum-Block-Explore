@@ -45,3 +45,5 @@ Then visit http://localhost:4200 in your browser of choice. You might get an err
 Install [geth](https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum "Geth install") if you don't already have it, then run the above command.
 
 Then refresh the page in your browser 
+
+If you have some question with this project, feel free to reach out.
